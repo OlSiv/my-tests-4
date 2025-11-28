@@ -1,4 +1,25 @@
 plugins {
+    id 'java-library'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation(
+            "org.junit.jupiter:junit-jupiter:5.9.2")
+}
+
+test {
+    useJUnitPlatform()
+}
+
+/*
+
+// -
+
+plugins {
     id 'java'
 }
 
@@ -18,3 +39,30 @@ dependencies {
 test {
     useJUnitPlatform()
 }
+
+// -
+
+plugins {
+    id 'java-library'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation (
+        "com.codeborne:selenide:6.11.2",
+        "org.junit.jupiter:junit-jupiter:5.9.2")
+        // это библиотеки
+}
+
+tasks.withType(JavaCompile){
+    options.encoding = 'UTF-8'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+ */
